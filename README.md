@@ -22,10 +22,7 @@ jeronimo = {
         "Fundamentos de ciberseguridad",
     ],
 
-    "construyendo": [
-        "aprendiendo-python  # registro diario",
-        "Nexora              # soluciones digitales para pymes",
-    ],
+    "proyecto_actual": "aprendiendo-python  # un ejercicio por día",
 
     "meta": "Forward Deployed Engineer",
     "idiomas": ["Español", "Inglés", "Alemán"],
@@ -47,15 +44,17 @@ jeronimo = {
 </p>
 
 <!-- ===================== TECNOLOGÍAS ===================== -->
-## 🛠️ Tecnologías
+## 🛠️ En lo que estoy ahora
 
-**Las uso**
+**Aprendiendo:** Python (desde cero) · Java (Estructuras de Datos en la universidad)
 
-<img src="https://skillicons.dev/icons?i=python,java,html,css,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java&theme=dark" />
 
-**Aprendiendo**
+**Herramientas que uso a diario**
 
-<img src="https://skillicons.dev/icons?i=linux,bash,aws,fastapi&theme=dark" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" />
+
+<!-- Regla: un ícono nuevo entra aquí solo cuando haya un repo que lo demuestre. -->
 
 <!-- ===================== PROGRESO ===================== -->
 ## 📈 Mi progreso
